@@ -15,4 +15,4 @@ https://api.iblockchainbank.eu/swap/send/litecoin_LTC/receive/bitcoin_BTC/amount
 ![Sample Exchange](https://doecoins.com/assets/images/ibbt-exchange.png)
 
 ***
-In order to complete the exchange, send `2.6` `litecoin_LTC`  to wallet address `Lfgqy5fBniXbVQGXb8KHn51o6njCdg38DA`
+> In order to complete the exchange, send `2.6` `litecoin_LTC`  to wallet address `Lfgqy5fBniXbVQGXb8KHn51o6njCdg38DA`
