@@ -3,7 +3,7 @@
 
 * send coin: `litecoin_LTC`
 * receive coin: `bitcoin_BTC`
-* amount exchanging: `2.6`
+* amount  `litecoin_LTC` exchanging: `2.6`
 * Wallet you want to receive the exchanged coins: `2NCjj3R14USBnFRxpovhFjHGNJPHP4JXTnZ`
 
 
