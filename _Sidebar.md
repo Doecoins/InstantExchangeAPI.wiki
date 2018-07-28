@@ -1,1 +1,1 @@
-Link Here
+No Messages Today
